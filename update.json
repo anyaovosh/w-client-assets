@@ -1,0 +1,169 @@
+[
+ {
+  "version": "0.3.15",
+  "client": true,
+  "download": []
+ },
+ {
+  "version": "0.3.14",
+  "client": true,
+  "download": []
+ },
+ {
+  "version": "0.3.13",
+  "client": true,
+  "download": [
+   "data/languages/russian.txt"
+  ]
+ },
+ {
+  "version": "0.3.12",
+  "client": true,
+  "download": []
+ },
+ {
+  "version": "0.3.11",
+  "client": true,
+  "download": []
+ },
+ {
+  "version": "0.3.10",
+  "client": true,
+  "download": []
+ },
+ {
+  "version": "0.3.9",
+  "client": true,
+  "download": [
+   "data/languages/russian.txt"
+  ]
+ },
+ {
+  "version": "0.3.8",
+  "client": true,
+  "download": [
+   "data/languages/russian.txt"
+  ]
+ },
+ {
+  "version": "0.3.7",
+  "client": true,
+  "download": [
+   "data/languages/russian.txt"
+  ]
+ },
+ {
+  "version": "0.3.6",
+  "client": true,
+  "download": [
+   "data/languages/russian.txt"
+  ]
+ },
+ {
+  "version": "0.3.5",
+  "client": true,
+  "download": []
+ },
+ {
+  "version": "0.3.4",
+  "client": true,
+  "download": [
+   "data/languages/russian.txt"
+  ]
+ },
+ {
+  "version": "0.3.3",
+  "client": true,
+  "download": [
+   "data/languages/russian.txt"
+  ]
+ },
+ {
+  "version": "0.3.2",
+  "client": true,
+  "download": [
+   "data/languages/russian.txt"
+  ]
+ },
+ {
+  "version": "0.3.1",
+  "client": true,
+  "download": []
+ },
+ {
+  "version": "0.3.0",
+  "client": true,
+  "download": []
+ },
+ {
+  "version": "0.2.9",
+  "client": true,
+  "download": []
+ },
+ {
+  "version": "0.2.8",
+  "client": true,
+  "download": [
+   "data/assets/entities/W Punch.png",
+   "data/assets/entities/W Retro.png",
+   "data/assets/entities/W Sakura.png",
+   "data/assets/entities/W.png",
+   "data/assets/entities/license.txt",
+   "data/assets/game/W Punch.png",
+   "data/assets/game/W Retro.png",
+   "data/assets/game/W Sakura.png",
+   "data/assets/game/W.png",
+   "data/languages/russian.txt"
+  ]
+ },
+ {
+  "version": "0.2.7",
+  "client": true,
+  "download": []
+ },
+ {
+  "version": "0.2.6",
+  "client": true,
+  "download": [
+   "data/languages/russian.txt"
+  ]
+ },
+ {
+  "version": "0.2.5",
+  "client": true,
+  "download": []
+ },
+ {
+  "version": "0.2.4",
+  "client": true,
+  "download": [
+   "data/languages/russian.txt"
+  ]
+ },
+ {
+  "version": "0.2.3",
+  "client": true,
+  "download": [
+   "data/languages/russian.txt"
+  ]
+ },
+ {
+  "version": "0.2.2",
+  "client": true,
+  "download": []
+ },
+ {
+  "version": "0.2.1",
+  "client": true,
+  "download": [
+   "data/languages/russian.txt"
+  ]
+ },
+ {
+  "version": "0.2.0",
+  "client": true,
+  "download": [
+   "data/languages/russian.txt"
+  ]
+ }
+]
